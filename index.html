@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Droid Reborn’un WeatherAlive uygulaması için Türkçe gizlilik politikası.">
+  <title>WeatherAlive Gizlilik Politikası</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="en" href="en/">
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="wrap masthead">
+    <span class="brand">Droid Reborn · WeatherAlive</span>
+    <nav aria-label="Dil">
+      <span aria-current="page">Türkçe</span>
+      <a href="en/" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main id="icerik" class="wrap">
+    <h1>WeatherAlive Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme <time datetime="2026-12-07">7 Aralık 2026</time></p>
+    <p>Bu politika, Droid Reborn tarafından geliştirilen WeatherAlive Android uygulamasının
+      (<strong>com.droidreborn.weatheralive</strong>) ve bu politika sayfasının veri kullanımını açıklar.
+      WeatherAlive, uygulama içi hesap açmadan kullanılabilir.</p>
+
+    <section aria-labelledby="konum">
+      <h2 id="konum">Konum ve GPS</h2>
+      <p>Cihaz konumunu kullanmayı seçtiğinizde WeatherAlive Android’den yaklaşık ve hassas konum izni ister.
+        Yaklaşık konuma izin verirseniz uygulama Android’in ağ ve birleşik konum sağlayıcılarını kullanabilir.
+        Hassas konuma izin verirseniz GPS de kullanılabilir. Uygulama ön plandayken alınan son başarılı
+        konumun koordinatları, yer adı ve zamanı cihazda saklanır. Uygulama, widget ve canlı duvar kâğıdı
+        hava durumunu aynı seçili konuma göre gösterir.</p>
+      <p>Konum iznini vermeden şehir, ilçe veya koordinat seçebilirsiniz. Yer dizini cihazda çalışır.
+        Uygulama, koordinatları yer adına çevirmek veya dizinde bulunmayan bir aramayı tamamlamak için
+        varsa Android’in adres çözümleme hizmetini kullanır. Bu hizmet, cihazda yapılandırılan sağlayıcıya
+        koordinatları veya arama metnini iletebilir. Android ayarlarında konum iznini geri alabilirsiniz.
+        Saklanan son konumu silmek için uygulama verilerini temizleyebilirsiniz.</p>
+    </section>
+
+    <section aria-labelledby="hava">
+      <h2 id="hava">Hava durumu verileri</h2>
+      <p>WeatherAlive, tahmin almak için seçili konumun enlem ve boylamını HTTPS üzerinden
+        <strong>MET Norway</strong> hizmetine gönderir. MET Norway isteklerinde koordinatlar dört
+        ondalık basamağa yuvarlanır. İstek, uygulamanın adını ve sürümünü tanıtan istemci bilgisi de
+        içerir. MET Norway, doğrudan gelen isteklerde IP adresini ve sorgudaki koordinatları
+        sunucu kayıtlarında saklar. WeatherAlive, son başarılı tahmini
+        çevrimdışı gösterebilmek için cihazda önbelleğe alır.
+        <a href="https://www.met.no/en/About-us/privacy">MET Norway gizlilik bildirimi</a></p>
+      <p>Bir sürüm önbellek sunucusuyla yapılandırılırsa hava durumu isteği bu sunucu üzerinden iletilir.
+        Lisanslı Open-Meteo uç noktası etkinleştirilen bir sürümde, o kaynak seçildiğinde aynı amaçla
+        seçili koordinatlar yapılandırılmış uç noktaya gönderilir.
+        <a href="https://open-meteo.com/en/terms">Open-Meteo koşulları ve gizlilik bilgileri</a></p>
+    </section>
+
+    <section aria-labelledby="fotograflar">
+      <h2 id="fotograflar">Fotoğraf erişimi</h2>
+      <p>Pro fotoğraf özelliği, Android dosya seçicisinde seçtiğiniz görselleri açar. WeatherAlive seçilen
+        görselleri duvar kâğıdı ve slayt gösterisi için ölçekleyip uygulamanın özel depolama alanına
+        JPEG kopyası olarak kaydeder. Fotoğraf işleme ve görüntüleme cihazda gerçekleşir.
+        WeatherAlive galerisinden silme işlemi, uygulamaya aktarılan kopyayı kaldırır.</p>
+      <p>İsteğe bağlı duvar kâğıdı hareketi için hareket sensörü verisi ve isteğe bağlı widget ayrıntıları
+        için pil seviyesi ile bir sonraki alarm bilgisi cihazda kullanılır.</p>
+    </section>
+
+    <section aria-labelledby="pro">
+      <h2 id="pro">Google Play Billing ve Pro</h2>
+      <p>Play satın alımı yapılandırılan sürümlerde tek seferlik <strong>weatheralive_pro</strong>
+        ürünü için fiyat, satın alma ve geri yükleme işlemleri Google Play üzerinden yürütülür.
+        Ödeme bilgilerini Google, kendi ödeme ekranında işler.
+        <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
+      <p>Pro sahipliğini doğrulamak için uygulama satın alma belgesini, belgenin imzasını ve uygulamanın
+        ürettiği rastgele kurulum kimliğini HTTPS üzerinden Droid Reborn’un doğrulama hizmetine
+        iletir. Hizmet, makbuzdaki satın alma belirteciyle durumu Google Play Android Publisher API
+        üzerinden kontrol eder. Makbuz hizmette istek süresince işlenir. Uygulama kurulum kimliğini
+        ve varsa imzalı Pro erişim belgesini cihazda saklar. Belge, doğrulamadan itibaren en fazla
+        48 saat çevrimdışı Pro erişimi sağlar.</p>
+    </section>
+
+    <section aria-labelledby="saklama">
+      <h2 id="saklama">Verilerin saklanması, korunması ve silinmesi</h2>
+      <ul>
+        <li>Son cihaz konumu ve tahminler cihazdaki uygulama depolamasında tutulur ve yeni veriler alındıkça
+          güncellenir. Kayıtlı şehirleri uygulamanın konum listesinden kaldırabilirsiniz.</li>
+        <li>İçe aktarılan fotoğraf kopyaları, uygulama ayarları ve yerel Pro bilgileri cihazda tutulur.
+          Tüm yerel uygulama verilerini silmek için Android’de <strong>Ayarlar → Uygulamalar →
+          WeatherAlive → Depolama → Verileri temizle</strong> yolunu kullanabilir veya uygulamayı
+          kaldırabilirsiniz.</li>
+        <li>Uygulama, Android’in özel uygulama depolamasını kullanır. Uygulama verileri, Android
+          bulut yedekleme ve cihaz aktarımı dışında tutulacak şekilde yapılandırılmıştır.
+          Hava durumu ve satın alma doğrulama istekleri HTTPS kullanır.</li>
+        <li>Google Play satın alma kayıtları ve hizmet sağlayıcıların sunucu kayıtları, ilgili sağlayıcıların
+          saklama ve silme kurallarına tabidir. Yerel verileri silmek Play satın alımını iptal etmez.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="hizmetler">
+      <h2 id="hizmetler">Üçüncü taraf hizmetleri</h2>
+      <p>Hava tahminlerinde MET Norway, yapılandırıldığında Open-Meteo, konum ve dosya seçiminde
+        cihazınızın Android hizmetleri, Pro işlemlerinde Google Play kullanılır. Çevrimdışı konum dizini,
+        uygulamaya dahil edilen GeoNames verilerine dayanır.
+        <a href="https://www.geonames.org/">GeoNames</a></p>
+      <p>Bu politikanın GitHub Pages kopyasını ziyaret ettiğinizde GitHub, IP adresinizi güvenlik
+        için kaydeder. Sayfa statik HTML ve CSS kullanır.
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a></p>
+    </section>
+
+    <section aria-labelledby="iletisim">
+      <h2 id="iletisim">Geliştirici ve gizlilik iletişimi</h2>
+      <p>Geliştirici <strong>Droid Reborn</strong>.</p>
+      <p>Gizlilik soruları ile erişim ve silme talepleri için GitHub üzerinden Droid Reborn’a
+        ulaşabilirsiniz. Bu kanal herkese açıktır. Kişisel bilgi paylaşmanız gerekiyorsa önce
+        özel bir yanıt kanalı isteyin.
+        <a href="https://github.com/Rmzn36/droid-reborn-privacy/issues/new">GitHub iletişim kanalı</a></p>
+      <p>Bu politikada değişiklik olduğunda güncel metin ve güncelleme tarihi bu sayfada yayımlanır.</p>
+    </section>
+  </main>
+</body>
+</html>
