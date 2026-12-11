@@ -20,37 +20,37 @@
   </header>
   <main id="content" class="wrap">
     <h1>WeatherAlive Privacy Policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
-    <p>This policy explains how the WeatherAlive Android app (<strong>com.droidreborn.weatheralive</strong>),
-      developed by Droid Reborn, and this policy page use data. You can use WeatherAlive without
-      creating an in-app account.</p>
+    <p class="updated">Last updated <time datetime="2026-12-11">December 11, 2026</time></p>
+    <p>This policy explains how version 1.1.4 of the WeatherAlive Android app
+      (<strong>com.droidreborn.weatheralive</strong>), developed by Droid Reborn, and this page use data.
+      You can use WeatherAlive without creating an in-app account.</p>
 
     <section aria-labelledby="location">
-      <h2 id="location">Location and GPS</h2>
-      <p>When you choose to use your device’s location, WeatherAlive asks Android for approximate and
-        precise location permission. With approximate permission, the app can use Android’s network
-        and fused location providers. Precise permission also allows GPS. The app saves the coordinates,
-        place name, and time of the last successful location obtained while the app was in the foreground.
-        The app, widgets, and live wallpaper use the same selected location for weather.</p>
+      <h2 id="location">Location information</h2>
+      <p>When you choose to use your device’s location, WeatherAlive 1.1.4 asks Android for approximate
+        location permission only. While the app is in the foreground, it uses Android’s network and
+        fused location providers and saves the coordinates, place name, and time of the last successful
+        approximate location on your device. The app, widgets, and live wallpaper use the forecast for
+        the same selected location.</p>
       <p>You can select a city, district, or coordinates without granting location permission. The place
         directory runs on your device. Where available, the app uses Android’s geocoding service to find
         a place name for coordinates or complete a search the directory cannot match. This service may
         send the coordinates or search text to the provider configured on your device. You can revoke
         location permission in Android settings and clear app data to delete the last saved location.</p>
+      <p>Version 1.1.3 can use precise device location with the user’s permission. After upgrading to
+        1.1.4, the app converts the previous automatic location to an approximate area when it is first
+        used and preserves the cached forecast. Manually selected places remain saved.</p>
     </section>
 
     <section aria-labelledby="weather">
       <h2 id="weather">Weather data</h2>
-      <p>WeatherAlive sends the selected latitude and longitude to <strong>MET Norway</strong> over
-        HTTPS to retrieve a forecast. Coordinates in MET Norway requests are rounded to four decimal
-        places. The request also identifies the app and its version. For direct requests, MET Norway
-        stores the IP address and requested coordinates in its server logs. WeatherAlive caches the
-        latest successful forecast on your device for offline use.
+      <p>WeatherAlive 1.1.4 sends the selected latitude and longitude directly to <strong>MET Norway</strong>
+        over HTTPS to retrieve a forecast. The app rounds coordinates to four decimal places. Automatic
+        locations use the approximate area provided by Android. Manually entered coordinates can identify
+        a specific point. The request also identifies the app and its version. MET Norway logs usage and
+        IP addresses under its own privacy rules. WeatherAlive caches the latest successful
+        forecast on your device for offline use.
         <a href="https://www.met.no/en/About-us/privacy">MET Norway Privacy Policy Statement</a></p>
-      <p>If a release is configured with a caching proxy, weather requests pass through that server.
-        In releases configured with a licensed Open-Meteo endpoint, selecting that provider sends the
-        selected coordinates to the configured endpoint for the same purpose.
-        <a href="https://open-meteo.com/en/terms">Open-Meteo Terms and Privacy</a></p>
     </section>
 
     <section aria-labelledby="photos">
@@ -65,22 +65,27 @@
 
     <section aria-labelledby="billing">
       <h2 id="billing">Google Play Billing and Pro</h2>
-      <p>In releases configured for Play purchases, Google Play provides pricing, purchase, and restore
-        for the one-time <strong>weatheralive_pro</strong> product. Google handles payment details in
+      <p>Google Play provides pricing, purchase, and restore for the one-time
+        <strong>weatheralive_pro</strong> product. Google handles payment details in
         its own checkout.
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
       <p>To verify Pro ownership, the app sends the purchase receipt, its signature, and a randomly
-        generated installation ID over HTTPS to Droid Reborn’s verification service. The service checks
-        the purchase status with Google Play’s Android Publisher API using the token in the receipt.
-        The service processes the receipt for the duration of the request. The app keeps the installation
-        ID and any signed Pro proof on your device. The proof permits offline Pro access for up to
-        48 hours after verification.</p>
+        generated installation ID over HTTPS to Droid Reborn’s verification service hosted on Cloudflare.
+        The service checks the purchase status with Google Play’s Android Publisher API using the token in
+        the receipt. The service processes the receipt in memory during the request. Its logs can include
+        technical information such as the verification stage, duration, and response status. The app keeps
+        the installation ID and any signed Pro proof on your device. The proof permits offline Pro access for
+        up to 48 hours.</p>
+      <p>For authorized Google Play reviewers, the app sends the entered review code and installation ID
+        over HTTPS to the review service hosted on Cloudflare. The service checks the code during the
+        request and issues a signed access proof valid for up to 12 hours. The app stores the proof on your device.
+        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></p>
     </section>
 
     <section aria-labelledby="retention">
       <h2 id="retention">Retention, security, and deletion</h2>
       <ul>
-        <li>The app keeps the last device location and forecast data in app storage and updates them
+        <li>The app keeps the last approximate device location and forecast data in app storage and updates them
           when new data arrives. You can remove saved cities from the location list.</li>
         <li>Imported photo copies, app settings, and local Pro information are stored on your device.
           To delete all local app data, use <strong>Settings → Apps → WeatherAlive → Storage →
@@ -95,9 +100,9 @@
 
     <section aria-labelledby="services">
       <h2 id="services">Third-party services</h2>
-      <p>WeatherAlive uses MET Norway for forecasts, Open-Meteo when configured, Android device services
-        for location and file selection, and Google Play for Pro purchases. The offline location
-        directory uses GeoNames data distributed with the app.
+      <p>WeatherAlive uses MET Norway for forecasts, Android device services for location and file selection,
+        and Google Play for purchases. Cloudflare hosts the purchase and review verification services.
+        The offline location directory uses GeoNames data distributed with the app.
         <a href="https://www.geonames.org/">GeoNames</a></p>
       <p>When you visit the GitHub Pages copy of this policy, GitHub logs your IP address for security.
         This page uses static HTML and CSS.

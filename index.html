@@ -20,38 +20,36 @@
   </header>
   <main id="icerik" class="wrap">
     <h1>WeatherAlive Gizlilik Politikası</h1>
-    <p class="updated">Son güncelleme <time datetime="2026-12-07">7 Aralık 2026</time></p>
+    <p class="updated">Son güncelleme <time datetime="2026-12-11">11 Aralık 2026</time></p>
     <p>Bu politika, Droid Reborn tarafından geliştirilen WeatherAlive Android uygulamasının
-      (<strong>com.droidreborn.weatheralive</strong>) ve bu politika sayfasının veri kullanımını açıklar.
+      1.1.4 sürümünün (<strong>com.droidreborn.weatheralive</strong>) ve bu sayfanın veri kullanımını açıklar.
       WeatherAlive, uygulama içi hesap açmadan kullanılabilir.</p>
 
     <section aria-labelledby="konum">
-      <h2 id="konum">Konum ve GPS</h2>
-      <p>Cihaz konumunu kullanmayı seçtiğinizde WeatherAlive Android’den yaklaşık ve hassas konum izni ister.
-        Yaklaşık konuma izin verirseniz uygulama Android’in ağ ve birleşik konum sağlayıcılarını kullanabilir.
-        Hassas konuma izin verirseniz GPS de kullanılabilir. Uygulama ön plandayken alınan son başarılı
-        konumun koordinatları, yer adı ve zamanı cihazda saklanır. Uygulama, widget ve canlı duvar kâğıdı
-        hava durumunu aynı seçili konuma göre gösterir.</p>
+      <h2 id="konum">Konum bilgisi</h2>
+      <p>Cihaz konumunu kullanmayı seçtiğinizde WeatherAlive 1.1.4, Android’den yalnızca yaklaşık
+        konum izni ister. Uygulama ön plandayken Android’in ağ ve birleşik konum sağlayıcılarından
+        aldığı son başarılı yaklaşık konumun koordinatlarını, yer adını ve zamanını cihazda saklar.
+        Uygulama, widget ve canlı duvar kâğıdı aynı seçili konumun tahminini kullanır.</p>
       <p>Konum iznini vermeden şehir, ilçe veya koordinat seçebilirsiniz. Yer dizini cihazda çalışır.
         Uygulama, koordinatları yer adına çevirmek veya dizinde bulunmayan bir aramayı tamamlamak için
         varsa Android’in adres çözümleme hizmetini kullanır. Bu hizmet, cihazda yapılandırılan sağlayıcıya
         koordinatları veya arama metnini iletebilir. Android ayarlarında konum iznini geri alabilirsiniz.
         Saklanan son konumu silmek için uygulama verilerini temizleyebilirsiniz.</p>
+      <p>1.1.3 sürümü, kullanıcı izin verdiğinde hassas cihaz konumu kullanabilir. 1.1.4’e yükseltildiğinde
+        eski otomatik konum kaydı, ilk kullanımda önbellekteki tahmini koruyarak yaklaşık bir alana taşınır.
+        Elle seçtiğiniz yerler kayıtlı kalır.</p>
     </section>
 
     <section aria-labelledby="hava">
       <h2 id="hava">Hava durumu verileri</h2>
-      <p>WeatherAlive, tahmin almak için seçili konumun enlem ve boylamını HTTPS üzerinden
-        <strong>MET Norway</strong> hizmetine gönderir. MET Norway isteklerinde koordinatlar dört
-        ondalık basamağa yuvarlanır. İstek, uygulamanın adını ve sürümünü tanıtan istemci bilgisi de
-        içerir. MET Norway, doğrudan gelen isteklerde IP adresini ve sorgudaki koordinatları
-        sunucu kayıtlarında saklar. WeatherAlive, son başarılı tahmini
-        çevrimdışı gösterebilmek için cihazda önbelleğe alır.
+      <p>WeatherAlive 1.1.4, tahmin almak için seçili konumun enlem ve boylamını doğrudan HTTPS
+        üzerinden <strong>MET Norway</strong> hizmetine gönderir. Koordinatlar dört ondalık basamağa
+        yuvarlanır. Otomatik konum Android’in verdiği yaklaşık alana dayanır. Elle girilen koordinatlar
+        belirli bir noktayı gösterebilir. İstek, uygulamanın adını ve sürümünü de içerir. MET Norway,
+        kullanım ve IP adresi bilgilerini kendi gizlilik kurallarına göre günlüğe kaydeder. WeatherAlive son başarılı
+        tahmini çevrimdışı gösterebilmek için cihazda önbelleğe alır.
         <a href="https://www.met.no/en/About-us/privacy">MET Norway gizlilik bildirimi</a></p>
-      <p>Bir sürüm önbellek sunucusuyla yapılandırılırsa hava durumu isteği bu sunucu üzerinden iletilir.
-        Lisanslı Open-Meteo uç noktası etkinleştirilen bir sürümde, o kaynak seçildiğinde aynı amaçla
-        seçili koordinatlar yapılandırılmış uç noktaya gönderilir.
-        <a href="https://open-meteo.com/en/terms">Open-Meteo koşulları ve gizlilik bilgileri</a></p>
     </section>
 
     <section aria-labelledby="fotograflar">
@@ -66,22 +64,27 @@
 
     <section aria-labelledby="pro">
       <h2 id="pro">Google Play Billing ve Pro</h2>
-      <p>Play satın alımı yapılandırılan sürümlerde tek seferlik <strong>weatheralive_pro</strong>
-        ürünü için fiyat, satın alma ve geri yükleme işlemleri Google Play üzerinden yürütülür.
+      <p>Tek seferlik <strong>weatheralive_pro</strong> ürünü için fiyat, satın alma ve geri yükleme
+        işlemleri Google Play üzerinden yürütülür.
         Ödeme bilgilerini Google, kendi ödeme ekranında işler.
         <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
       <p>Pro sahipliğini doğrulamak için uygulama satın alma belgesini, belgenin imzasını ve uygulamanın
-        ürettiği rastgele kurulum kimliğini HTTPS üzerinden Droid Reborn’un doğrulama hizmetine
-        iletir. Hizmet, makbuzdaki satın alma belirteciyle durumu Google Play Android Publisher API
-        üzerinden kontrol eder. Makbuz hizmette istek süresince işlenir. Uygulama kurulum kimliğini
-        ve varsa imzalı Pro erişim belgesini cihazda saklar. Belge, doğrulamadan itibaren en fazla
+        ürettiği rastgele kurulum kimliğini HTTPS üzerinden Cloudflare’da barındırılan Droid Reborn
+        doğrulama hizmetine iletir. Hizmet, makbuzdaki satın alma belirteciyle durumu Google Play
+        Android Publisher API üzerinden kontrol eder. Makbuz, doğrulama isteği sırasında bellekte işlenir.
+        Doğrulama hizmeti işlem aşaması, süre ve yanıt durumu gibi teknik bilgileri günlüğe yazabilir.
+        Uygulama kurulum kimliğini ve varsa imzalı Pro erişim belgesini cihazda saklar. Belge en fazla
         48 saat çevrimdışı Pro erişimi sağlar.</p>
+      <p>Yetkili Google Play inceleme ekibi için uygulama, girilen inceleme kodunu ve kurulum kimliğini
+        HTTPS üzerinden Cloudflare’da barındırılan inceleme hizmetine iletir. Bu istek sırasında kod
+        doğrulanır ve en fazla 12 saat geçerli imzalı erişim belgesi üretilir. Uygulama belgeyi cihazda saklar.
+        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a></p>
     </section>
 
     <section aria-labelledby="saklama">
       <h2 id="saklama">Verilerin saklanması, korunması ve silinmesi</h2>
       <ul>
-        <li>Son cihaz konumu ve tahminler cihazdaki uygulama depolamasında tutulur ve yeni veriler alındıkça
+        <li>Son yaklaşık cihaz konumu ve tahminler cihazdaki uygulama depolamasında tutulur ve yeni veriler alındıkça
           güncellenir. Kayıtlı şehirleri uygulamanın konum listesinden kaldırabilirsiniz.</li>
         <li>İçe aktarılan fotoğraf kopyaları, uygulama ayarları ve yerel Pro bilgileri cihazda tutulur.
           Tüm yerel uygulama verilerini silmek için Android’de <strong>Ayarlar → Uygulamalar →
@@ -97,9 +100,9 @@
 
     <section aria-labelledby="hizmetler">
       <h2 id="hizmetler">Üçüncü taraf hizmetleri</h2>
-      <p>Hava tahminlerinde MET Norway, yapılandırıldığında Open-Meteo, konum ve dosya seçiminde
-        cihazınızın Android hizmetleri, Pro işlemlerinde Google Play kullanılır. Çevrimdışı konum dizini,
-        uygulamaya dahil edilen GeoNames verilerine dayanır.
+      <p>WeatherAlive, tahminler için MET Norway’i, konum ve dosya seçimi için cihazınızın Android hizmetlerini,
+        satın alımlar için Google Play’i kullanır. Cloudflare, satın alma ve inceleme doğrulama hizmetlerini
+        barındırır. Çevrimdışı konum dizini, uygulamaya dahil edilen GeoNames verilerine dayanır.
         <a href="https://www.geonames.org/">GeoNames</a></p>
       <p>Bu politikanın GitHub Pages kopyasını ziyaret ettiğinizde GitHub, IP adresinizi güvenlik
         için kaydeder. Sayfa statik HTML ve CSS kullanır.
