@@ -20,18 +20,20 @@
   </header>
   <main id="content" class="wrap">
     <h1>WeatherAlive Privacy Policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-15">December 15, 2026</time></p>
-    <p>This policy explains how version 1.1.4 and the advertising-enabled version 1.1.5 of the WeatherAlive Android app
+    <p class="updated">Last updated <time datetime="2026-12-16">December 16, 2026</time></p>
+    <p>This policy explains how versions 1.1.4, 1.1.5 and 1.1.6 of the WeatherAlive Android app
       (<strong>com.droidreborn.weatheralive</strong>), developed by Droid Reborn, and this page use data.
       You can use WeatherAlive without creating an in-app account.</p>
 
     <section aria-labelledby="location">
       <h2 id="location">Location information</h2>
-      <p>When you choose to use your device’s location, WeatherAlive 1.1.4 asks Android for approximate
-        location permission only. While the app is in the foreground, it uses Android’s network and
-        fused location providers and saves the coordinates, place name, and time of the last successful
-        approximate location on your device. The app, widgets, and live wallpaper use the forecast for
-        the same selected location.</p>
+      <p>If you choose device location, WeatherAlive versions 1.1.4, 1.1.5 and 1.1.6 ask only for
+        approximate location access. While in the foreground, the app can use Android’s network and
+        fused location services. Version 1.1.6 can also use a recent fix, Google Play services when
+        available and Android’s GPS provider when you request a refresh. The app does not request
+        precise or background location access. It saves the coordinates, place name and time of the
+        last successful approximate fix on your device. The app, widgets and live wallpaper use
+        the forecast for the same selected location.</p>
       <p>You can select a city, district, or coordinates without granting location permission. The place
         directory runs on your device. Where available, the app uses Android’s geocoding service to find
         a place name for coordinates or complete a search the directory cannot match. This service may
@@ -44,7 +46,7 @@
 
     <section aria-labelledby="weather">
       <h2 id="weather">Weather data</h2>
-      <p>WeatherAlive 1.1.4 sends the selected latitude and longitude directly to <strong>MET Norway</strong>
+      <p>WeatherAlive sends the selected latitude and longitude directly to <strong>MET Norway</strong>
         over HTTPS to retrieve a forecast. The app rounds coordinates to four decimal places. Automatic
         locations use the approximate area provided by Android. Manually entered coordinates can identify
         a specific point. The request also identifies the app and its version. MET Norway logs usage and
@@ -83,10 +85,27 @@
         <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></p>
     </section>
 
-<section aria-labelledby="ads"><h2 id="ads">Advertising and privacy choices</h2>
-<p>In ad-enabled versions, free use may be supported by Google AdMob. For ad delivery, measurement, analytics and invalid-traffic prevention, the Google Mobile Ads SDK may process and share with Google IP addresses (which may be used to infer approximate location), app interactions, ad impressions and clicks, device or account identifiers including advertising IDs, diagnostics and performance data. Data may be transmitted over the network. Ad providers process this information under their own policies and applicable user choices.</p>
-<p>Google User Messaging Platform (UMP) is used where required to collect and store choices concerning personalized ads and local storage. You can consent, decline or manage your choices. In ad-enabled versions, use the in-app ad privacy options when required to change your choices. Android advertising ID settings and <a href="https://myadcenter.google.com/">Google My Ad Center</a> provide additional controls. Declining consent should not block basic app functions; limited ads or no ads may be shown depending on permissions and configuration.</p>
-<p>In versions offering Pro purchases, an active Pro entitlement removes ad displays. Rewarded ads are voluntary and grant only the stated in-app reward, not a Pro purchase. Learn more: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://policies.google.com/technologies/partner-sites">Google partner services</a>.</p></section>
+    <section aria-labelledby="ads">
+      <h2 id="ads">Advertising and privacy choices</h2>
+      <p>Version 1.1.4 has no advertising. The 1.1.6 closed test uses Google sample ads.
+        Free users may see a banner on the Today tab. Watching a rewarded ad on the Wallpaper
+        tab is optional. Earning the reward unlocks the Rain theme for this installation.
+        The app does not display ads while your Pro entitlement is active.</p>
+      <p>Test ads also use the Google Mobile Ads SDK. For ad delivery, measurement, analytics and
+        fraud prevention, the SDK can collect and share with Google your IP address, advertising ID,
+        app set ID, related device or account identifiers, app launches, taps, ad impressions,
+        video views, clicks, crash logs, diagnostics and performance data. Google may estimate
+        your approximate location from your IP address. WeatherAlive does not add the forecast
+        coordinates you select to ad requests.</p>
+      <p>Where required, Google’s User Messaging Platform (UMP) collects your choices about ads and
+        data storage on your device. You can accept, decline or manage the choices offered to you.
+        Where applicable, use the Ad privacy options button in the app to change those choices.
+        You can use basic weather features without accepting personalized ads. Your choices may
+        limit ads or prevent them from appearing.</p>
+      <p>For additional controls, use Android advertising ID settings and <a href="https://myadcenter.google.com/">Google My Ad Center</a>.
+        Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+        <a href="https://policies.google.com/technologies/partner-sites">how Google uses data in partner apps</a> for details.</p>
+    </section>
     <section aria-labelledby="retention">
       <h2 id="retention">Retention, security, and deletion</h2>
       <ul>
